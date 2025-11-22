@@ -1,0 +1,47 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit cache
+.streamlit/
+
+# VSCode settings
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Environment files
+.env
+*.env
+
+# Data files (large or sensitive datasets)
+data/*.csv
+data/*.tsv
+data/*.json
+data/*.xlsx
+
+# Except: allow small sample metadata.csv for assignment
+!data/metadata.csv
+
+# OS generated files
+Thumbs.db

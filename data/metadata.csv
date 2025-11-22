@@ -1,0 +1,9 @@
+cord_uid,title,abstract,publish_time,authors,journal,source_x
+abc123,Clinical characteristics of COVID-19 patients,"This study describes clinical characteristics of COVID-19 patients in Wuhan.",2020-03-15,"Wang L; Li M","The Lancet",PMC
+def456,Impact of lockdown on coronavirus spread,"Lockdown significantly reduced virus transmission in several regions.",2020-04-02,"Singh R; Ahmed Y","Nature",Publisher
+ghi789,COVID-19 vaccine development progress,"Overview of candidate vaccines and early trial results.",2021-01-10,"Chen Z; Wu K","JAMA",Publisher
+jkl012,Effects of mask usage on infection rates,"Population-wide mask usage correlated with lower infection rates.",2020-06-25,"Kim H; Park S","BMJ",medrxiv
+mno345,Genomic sequencing of SARS-CoV-2 variants,"Analysis of emerging SARS-CoV-2 variants using genomic data.",2021-09-30,"Garcia D; Patel S","Science",biorxiv
+pqr678,Long-term health effects after COVID-19 recovery,"Study explores long-term complications after COVID recovery.",2022-02-15,"Lopez M; Green T","NEJM",PMC
+stu901,Mathematical models for predicting COVID-19 spread,"We propose models for predicting infection peaks.",2019-12-20,"Obi J; Mensah P","PLOS One",Publisher
+vwx234,Public behavior response to pandemic restrictions,"Survey analyzing population response to public health guidelines.",2020-08-12,"Ngugi P; Okoth L","BMC Public Health",PMC
